@@ -1,32 +1,32 @@
-Spotify Top Tracks
-
-A Python app that pulls an artist's top 10 tracks straight from the Spotify API — type in an artist, get their most popular songs back.
-
-Why I built it:
-I wanted hands-on practice with OAuth and working against a real, well-documented public API before tackling anything more complex.
-Spotify's API is a great sandbox for that — authentication, querying, and parsing JSON responses all in one small project.
-
-What it does:
-Takes an artist name as input
-Authenticates with the Spotify API
-Returns that artist's top 10 tracks
-
-
-Built with:
-Python
-Spotify Web API
-
-
-What I learned:
-Setting up OAuth authentication and handling API credentials securely
-Parsing and working with JSON responses from a real-world API
-[Add: anything you ran into — rate limits, handling artists with ambiguous names, etc.]
-
-
-Running it:
-bashgit clone https://github.com/chaneleef/Spotify-API-Python.git
-cd Spotify-API-Python
-pip install -r requirements.txt
+# Spotify Top Tracks
+ 
+A Python command-line app that searches for an artist and returns their top 10 tracks using the Spotify Web API.
+ 
+## How It Works
+ 
+- Authenticates with Spotify using the OAuth 2.0 Client Credentials flow
+- Searches for the artist by name and returns the closest match
+- Fetches and prints the artist's top 10 tracks
+- Keeps API credentials out of the code with environment variables
+ 
+## Tech Stack
+ 
+Python, Spotify Web API, Requests, python-dotenv
+ 
+## Run Locally
+ 
+1. Create an app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) to get a client ID and secret.
+2. Add them to a `.env` file in the project folder:
+ 
+```
+CLIENT_ID=your_client_id
+CLIENT_SECRET=your_client_secret
+```
+ 
+3. Install the dependencies and run the app:
+ 
+```bash
+pip install requests python-dotenv
 python main.py
-
-You'll need your own Spotify API credentials — set them as environment variables, don't commit them. [Add specific env var names/setup steps]
+```
+ 
